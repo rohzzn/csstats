@@ -1,5 +1,7 @@
 # CS2 Recon
 
+<a href="https://buymeacoffee.com/rohzzn"><img src="https://raw.githubusercontent.com/rohzzn/.github/main/coffee.gif" width="262" alt="Buy me a coffee"></a>
+
 A Chrome extension that shows CS2 player stats directly on Steam profiles — no tab switching, no searching.
 
 ## What it shows
